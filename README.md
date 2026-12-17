@@ -1,5 +1,4 @@
-# agile-project-1
-# [Project Name] — Investigation Management & Security System
+# Investigation Management & Security System
 
 A centralized platform for managing security incidents, digital evidence, case workflows, and audit trails with role-based access control and chain-of-custody tracking.
 
