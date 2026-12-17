@@ -18,15 +18,3 @@ A centralized platform for managing security incidents, digital evidence, case w
 * **Database:** [e.g., PostgreSQL / MongoDB]
 * **Authentication & Security:** [e.g., JWT / OAuth2 / Argon2 / TLS / KMS]
 * **Storage:** [e.g., S3-compatible object storage with server-side encryption]
-
-## System Architecture
-
-```text
-[Client Web/Mobile App]
-         │
-         ▼ (HTTPS / TLS)
-[API Gateway & Auth Service]
-         │
-         ├──► [Case & Workflow Service] ──► [Primary Database]
-         ├──► [Evidence & Audit Service] ─► [Encrypted Object Storage + Append-Only Logs]
-         └──► [Notification / Alerting]
